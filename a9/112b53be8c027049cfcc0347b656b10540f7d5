@@ -1,0 +1,35 @@
+src/SearchHandler.ts
+  s_35f26f4f8dd56b::t_9f4180e43e0048 1-35
+src/renderers/DivTableRenderer.ts
+  s_35f26f4f8dd56b::t_293130bc9e33c0 358
+  s_35f26f4f8dd56b::t_4b9a504b63e3cc 28-37,49
+src/styles.scss
+  s_35f26f4f8dd56b::t_07f9c74bb614bc 1242,1244-1245
+  s_35f26f4f8dd56b::t_666be223201060 1251,1253-1264
+  s_35f26f4f8dd56b::t_777c8817294107 1238-1241,1243,1246-1250,1252,1265-1277
+src/icons.ts
+  s_35f26f4f8dd56b::t_72865ddaac33aa 34
+src/renderers/AbstractTableRenderer.ts
+  s_35f26f4f8dd56b::t_fd3f52dee408e9 143-146
+  s_35f26f4f8dd56b::t_7168a73c22653a 82
+  s_35f26f4f8dd56b::t_3d7d6d3e207625 45-51
+  s_35f26f4f8dd56b::t_46f75fb1c07861 246-247
+  s_35f26f4f8dd56b::t_361dd80cbdc0b5 17
+  s_35f26f4f8dd56b::t_b28f1d33a20e77 182-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "a9112b53be8c027049cfcc0347b656b10540f7d5",
+  "prompts": {},
+  "sessions": {
+    "s_35f26f4f8dd56b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "258f1ce2-df5a-48fe-9f5f-ed5cedb506be",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Victor <roliveira.victor@gmail.com>"
+    }
+  }
+}
